@@ -344,6 +344,15 @@ A subset of logos is also available locally in `assets/logos/` (`dark/` and `lig
 - Use `light` variants (light-colored logos) on dark backgrounds (Navy, Smoke)
 - Use `dark` variants (dark-colored logos) on light backgrounds (Pearl, white)
 
+### Other companies' logos
+
+Partner badges follow the partner's own programme rules. For any other company or product logo:
+
+1. Use the logo already in the repo you work in, if there is one.
+2. Search [theSVG](https://thesvg.org). Its index is `https://thesvg.org/api/icons-full.json`. Check the company URL, because a name can match a different company. Look at the logo on its real background, because some default files are white. Read the `license` field.
+3. If there is no match, use the company's own brand page, then a general web search.
+4. Commit the file and record its source. Do not link to a CDN, and do not recolour or redraw the artwork.
+
 ## Layout Approach
 
 Structured, content-driven layouts that simplify complex structures.
