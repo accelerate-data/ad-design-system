@@ -136,6 +136,7 @@ These fonts embody the brand's precise, rational, systems-minded personality wit
 - **Monospace for data values**: numbers, IDs, codes, timestamps
 - Use `tabular-nums` for columnar number alignment
 - **Never** use decorative or display fonts for UI text
+- **Self-contained artifacts** (a single HTML file, a claude.ai artifact, a standalone SVG) cannot load a font from a CDN or a relative path. Embed each font that they use as a base64 `@font-face` data URI. Use the WOFF2 files in `assets/fonts/`
 
 ## Spacing System
 
